@@ -1,0 +1,222 @@
+/* global.css */
+
+/* Reset and basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Ensure the html and body take up the full height of the viewport */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Flexbox layout to stretch the main content and push the footer to the bottom */
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ensure the container takes at least the full viewport height */
+}
+
+/* Main content area stretches to fill the available space */
+.main-content {
+  flex: 1; /* This makes the main content stretch to fill the remaining space */
+  padding: 2rem; /* Add padding as needed */
+  max-width: 1200px; /* Optional: Limit the width of the main content */
+  width: 100%;
+  margin: 0 auto; /* Center the content */
+}
+
+/* Footer stays at the bottom */
+.footer {
+  flex-shrink: 0; /* Prevent the footer from shrinking */
+  padding: 1rem 2rem;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+}
+
+body,
+html {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Header styles */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #333;
+  color: #fff;
+}
+
+.header-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+}
+
+.nav-item a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-item a:hover {
+  color: #007bff;
+}
+
+.user-btn {
+  display: flex;
+  align-items: center;
+}
+
+/* Main content styles */
+.main {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-grow: 1;
+}
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.file-input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.upload-button {
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.upload-button:hover {
+  background-color: #0056b3;
+}
+
+.progress {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Images page styles */
+.container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.image-container {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.image-container:hover {
+  transform: translateY(-5px);
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.print-button {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 0 0 8px 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.print-button:hover {
+  background-color: #218838;
+}
+
+.loading,
+.no-images {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.error {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #dc3545;
+}
+
+/* Footer styles */
+.footer {
+  padding: 1rem 2rem;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+}
+
+.footer-nav {
+  margin-top: 0.5rem;
+}
+
+.footer-nav-list {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 1rem;
+}
+
+.footer-nav-item {
+  color: #fff;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-nav-item:hover {
+  color: #007bff;
+}
